@@ -1,0 +1,100 @@
+[
+  {
+    "capability": "code",
+    "source": "github:Free-Badge332/roadready-rentals-82",
+    "outcome": "Preserve source application",
+    "status": "in_progress",
+    "next_action": "Copy compatible source"
+  },
+  {
+    "capability": "schema",
+    "source": "github:Free-Badge332/roadready-rentals-82",
+    "outcome": "Preserve existing service without modifying source environment",
+    "status": "preserved",
+    "next_action": "No schema changes requested"
+  },
+  {
+    "capability": "records",
+    "source": "github:Free-Badge332/roadready-rentals-82",
+    "outcome": "Keep original configured service",
+    "status": "unverified",
+    "next_action": "Check public reads in running app"
+  },
+  {
+    "capability": "auth identities",
+    "source": "github:Free-Badge332/roadready-rentals-82",
+    "outcome": "Preserve source sign-in",
+    "status": "unverified",
+    "next_action": "Requires user account for signed-in checks"
+  },
+  {
+    "capability": "authorization",
+    "source": "github:Free-Badge332/roadready-rentals-82",
+    "outcome": "Preserve source authorization code",
+    "status": "preserved",
+    "next_action": "Do not weaken access checks"
+  },
+  {
+    "capability": "uploaded file bytes",
+    "source": "github:Free-Badge332/roadready-rentals-82",
+    "outcome": "Transfer source media unchanged",
+    "status": "blocked",
+    "next_action": "Original hero host returned HTTP 401; request files"
+  },
+  {
+    "capability": "external providers",
+    "source": "github:Free-Badge332/roadready-rentals-82",
+    "outcome": "Preserve original service configuration",
+    "status": "preserved",
+    "next_action": "Check availability without changing .env"
+  },
+  {
+    "capability": "public endpoints",
+    "source": "github:Free-Badge332/roadready-rentals-82",
+    "outcome": "Preserve source endpoints",
+    "status": "in_progress",
+    "next_action": "Copy source routes"
+  },
+  {
+    "capability": "callbacks",
+    "source": "github:Free-Badge332/roadready-rentals-82",
+    "outcome": "Preserve source callbacks",
+    "status": "unverified",
+    "next_action": "User must authorize new app origin if required"
+  },
+  {
+    "capability": "webhooks",
+    "source": "github:Free-Badge332/roadready-rentals-82",
+    "outcome": "No active webhook route detected",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "schedules",
+    "source": "github:Free-Badge332/roadready-rentals-82",
+    "outcome": "Preserve backend source as reference",
+    "status": "unverified",
+    "next_action": "Separate Nest backend is not used by frontend cloud adapter"
+  },
+  {
+    "capability": "secrets",
+    "source": "github:Free-Badge332/roadready-rentals-82",
+    "outcome": "Source .env contains publishable configuration only",
+    "status": "preserved",
+    "next_action": "Copy bytes unchanged; no private credentials"
+  },
+  {
+    "capability": "cutover",
+    "source": "github:Free-Badge332/roadready-rentals-82",
+    "outcome": "No production cutover requested",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "verification",
+    "source": "github:Free-Badge332/roadready-rentals-82",
+    "outcome": "Browser and original tests",
+    "status": "pending",
+    "next_action": "Run after import"
+  }
+]
